@@ -1,7 +1,1 @@
 week,game,team,bookmaker,spread,spread_price,median_spread,true_spread,market_total_live,total_bin_close,total_bin,total_bin_source,cover_probability,implied_odds_spread,cover_edge,distance_from_median,median_line_row,highest_cover_row,last_update_api,commence_time
-13,Sacramento State@Hawaii Rainbow Warriors,Hawaii Rainbow Warriors,Fanatics,-4.5,340,-2.5,-9.5,29.5,1,1,live_market,0.58559964,0.22727272727272727,0.3583269127272727,2,FALSE,TRUE,2026-11-29T07:10:55Z,2026-11-29T04:05:48Z
-13,Sacramento State@Hawaii Rainbow Warriors,Hawaii Rainbow Warriors,Caesars,-2.5,-560,-2.5,-9.5,29.5,1,1,live_market,0.64013263,0.8484848484848485,-0.20835221848484853,0,FALSE,FALSE,2026-11-29T07:18:42Z,2026-11-29T04:05:48Z
-13,Sacramento State@Hawaii Rainbow Warriors,Hawaii Rainbow Warriors,DraftKings,-2.5,-514,-2.5,-9.5,29.5,1,1,live_market,0.64013263,0.8371335504885994,-0.1970009204885994,0,TRUE,FALSE,2026-11-29T07:13:22Z,2026-11-29T04:05:48Z
-13,Sacramento State@Hawaii Rainbow Warriors,Sacramento State,Caesars,2.5,350,2.5,9.5,29.5,1,1,live_market,0.35668065,0.2222222222222222,0.13445842777777778,0,TRUE,TRUE,2026-11-29T07:18:42Z,2026-11-29T04:05:48Z
-13,Sacramento State@Hawaii Rainbow Warriors,Sacramento State,DraftKings,2.5,341,2.5,9.5,29.5,1,1,live_market,0.35668065,0.22675736961451248,0.1299232803854875,0,FALSE,FALSE,2026-11-29T07:13:22Z,2026-11-29T04:05:48Z
-13,Sacramento State@Hawaii Rainbow Warriors,Sacramento State,Fanatics,4.5,-600,2.5,9.5,29.5,1,1,live_market,0.41789765,0.8571428571428571,-0.4392452071428571,2,FALSE,FALSE,2026-11-29T07:10:55Z,2026-11-29T04:05:48Z
