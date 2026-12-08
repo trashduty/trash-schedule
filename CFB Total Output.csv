@@ -1,11 +1,6 @@
 ﻿game_id,week,team,home_team_id,opponent,away_team_id,Home_pts,Away_pts,model_prediction_raw,model_prediction,over_under_open,over_under
-401869535,14,Liberty,2335,Jacksonville State,55,36.5,19.5,56,53,52.5,51.5
-401869546,14,Georgia Southern,290,Louisiana Tech,2348,31,23,54,52,51.5,52
-401869533,14,Utah,254,Texas Tech,2641,27.5,24,51.5,57.5,59.5,61.5
-401869542,14,Boise State,68,San Diego State,21,31.5,18,49.5,56,58,58
-401874049,14,New Mexico,167,North Dakota State,2449,23.5,14,38,39.5,40,40.5
-401869536,14,Buffalo,2084,Toledo,2649,16.5,21,37.5,47,49.5,49.5
-401858318,14,Miami,2390,Wake Forest,154,30,26.5,56.5,57.5,57.5,58.5
-401869545,14,Georgia,61,Texas,251,32.5,21.5,54,46.5,44.5,44.5
-401869534,14,UCLA,26,Indiana,84,20.5,28,48.5,41.5,39.5,38.5
-401869532,14,UT San Antonio,2636,North Texas,249,32.5,28.5,61,54.5,53,54.5
+401862844,15,Army,349,Navy,2426,25.5,26.5,52,40.5,38,38.5
+401874295,16,BYU,252,Indiana,84,27.5,25.5,53,45,43.5,44
+401874296,16,Tennessee,2633,Iowa,2294,25.5,22,48,39,37,37
+401874297,16,Texas,251,Boise State,68,33,22.5,55.5,51.5,50.5,51.5
+401874298,16,Miami,2390,Texas Tech,2641,33.5,23.5,57,62.5,64,64.5
