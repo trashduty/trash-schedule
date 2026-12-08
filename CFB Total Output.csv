@@ -1,5 +1,5 @@
 ﻿game_id,week,team,home_team_id,opponent,away_team_id,Home_pts,Away_pts,model_prediction_raw,model_prediction,over_under_open,over_under
-401862844,15,Army,349,Navy,2426,25.5,26.5,52,40.5,38,38.5
+401862844,15,Army,349,Navy,2426,26,26.5,52.5,40.5,38,37.5
 401874295,16,BYU,252,Indiana,84,27.5,25.5,53,45,43.5,44
 401874296,16,Tennessee,2633,Iowa,2294,25.5,22,48,39,37,37
 401874297,16,Texas,251,Boise State,68,33,22.5,55.5,51.5,50.5,51.5
