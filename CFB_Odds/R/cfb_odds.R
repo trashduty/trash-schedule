@@ -149,7 +149,7 @@ get_odds_api <- function(cfb_crosswalk = NULL,
     rename(bookmaker_id = key_7, market = key_10, bookmaker = title,
            last_update_api = last_update_9, last_update_markets = last_update_11) |>
     filter(bookmaker_id %in% c("betmgm", "betrivers", "draftkings", "fanduel",
-                               "espnbet", "fanatics", "williamhill_us")) |>
+                               "espnbet", "fanatics", "williamhill_us", "circasports")) |>
     mutate(commence_ny = lubridate::as_date(lubridate::ymd_hms(commence_time, tz = "America/New_York")),
            .after = commence_time) |>
     left_join(team_name_lookup, by = c("home_team" = "team_name")) |>
