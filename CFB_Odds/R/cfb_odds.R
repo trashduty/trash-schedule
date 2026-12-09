@@ -231,6 +231,7 @@ api_spreads <- api_data |>
     game,
     commence_time,   # kept
     last_update_api,
+    bookmaker_id,
     bookmaker,
     team,
     spread = point,
@@ -250,6 +251,7 @@ odds_lookup_joined <- model_raw |>
       spread,
       spread_price,
       last_update_api,
+      bookmaker_id,
       bookmaker,
       logo
     ),
@@ -329,7 +331,8 @@ odds_calculated <- odds_lookup_joined |>
     .by_group = TRUE
   ) |>
   mutate(
-    highest_cover_row = row_number() == 1
+    # Circa contributes to the market line but is ineligible for Best Book.
+    highest_cover_row = row_number() == match(TRUE, bookmaker_id != "circasports", nomatch = 0L)
   ) |>
   ungroup()
 cfb_sportsbook_odds_audit <- odds_calculated |>

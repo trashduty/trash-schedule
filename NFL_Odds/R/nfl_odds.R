@@ -186,6 +186,7 @@ if (!is.null(api_data)) {
       game_date_est,
       game_time_est,
       last_update_api,
+      bookmaker_id,
       bookmaker,
       home_abbr,
       away_abbr,
@@ -199,7 +200,7 @@ if (!is.null(api_data)) {
   api_totals <- api_data |> 
     filter(market == "totals") |> 
     mutate(game = paste0(away_abbr, "@", home_abbr)) |> 
-    select(week, game, bookmaker, name, total_price = price, total = point)
+    select(week, game, bookmaker_id, bookmaker, name, total_price = price, total = point)
     
   odds_calculated <- model_raw |> 
     mutate(team = clean_team_abbrs(team)) |> 
@@ -216,6 +217,7 @@ if (!is.null(api_data)) {
         spread_price,
         last_update_api,
         team_logo_espn,
+        bookmaker_id,
         bookmaker
       ), 
       by = c("week", "team")
@@ -265,6 +267,7 @@ if (!is.null(api_data)) {
       spread_price,
       spread_cover_probability,
       spread_edge,
+      bookmaker_id,
       bookmaker,
       raw_model,
       last_update_api
@@ -288,7 +291,8 @@ if (!is.null(api_data)) {
       .by_group = TRUE
     ) |>
     mutate(
-      highest_edge_row = row_number() == 1
+      # Circa contributes to the market line but is ineligible for Best Book.
+      highest_edge_row = row_number() == match(TRUE, bookmaker_id != "circasports", nomatch = 0L)
     ) |>
     ungroup() |> 
     arrange(week, game, team, -spread_edge)
@@ -314,7 +318,7 @@ if (!is.null(api_data)) {
     )
 
   totals_odds <- odds_calculated |> 
-    left_join(api_totals, by = c("week", "game", "bookmaker"), 
+    left_join(api_totals, by = c("week", "game", "bookmaker_id", "bookmaker"),
               relationship = "many-to-many") |> 
     filter(!is.na(name)) |> 
     mutate(bin_cat = case_when(
@@ -349,13 +353,16 @@ if (!is.null(api_data)) {
       probability,
       edge = total_probability,
       last_update_api,
+      bookmaker_id,
       bookmaker
     ) |> 
     arrange(week, team, game, name, -edge) |> 
     group_by(week, team, game, name) |> 
     mutate(
       median_edge_row = row_number(-edge) == ceiling(n()/2),
-      highest_edge_row = row_number(-edge) == 1
+      highest_edge_row = row_number() == match(
+        TRUE, bookmaker_id != "circasports" & !is.na(edge), nomatch = 0L
+      )
     ) |> 
     ungroup()
   

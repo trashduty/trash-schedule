@@ -215,6 +215,7 @@ api_totals_bookmaker <- api_data |>
     game,
     commence_time,   # kept
     last_update_api,
+    bookmaker_id,
     bookmaker,
     total = point,
     total_price = price
@@ -282,6 +283,7 @@ totals_lookup_joined <- model_with_game |>
       total,
       total_price,
       last_update_api,
+      bookmaker_id,
       bookmaker
     ),
     by = "game",
@@ -353,6 +355,7 @@ totals_median_summary <- totals_calculated |>
   )
 
 totals_best_summary <- totals_calculated |>
+  filter(bookmaker_id != "circasports") |>
   arrange(week, game, desc(over_edge), bookmaker) |>
   slice_head(n = 1, by = c(week, game)) |>
   transmute(
