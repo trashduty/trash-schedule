@@ -1,5 +1,5 @@
 week,game,model_prediction,median_over_line,median_over_price,median_over_cover_probability,median_over_edge,median_under_line,median_under_price,median_under_cover_probability,median_under_edge,best_over_book,best_over_line,best_over_price,best_over_cover_probability,best_over_edge,best_under_book,best_under_line,best_under_price,best_under_cover_probability,best_under_edge
-14,PIT@JAX,42,37.5,-110,0.6203778,0.09656827619047614,38,-110,0.3796222,-0.14418732380952382,DraftKings,37.5,-107,0.6203778,0.10346958743961354,BetRivers,37.5,-108,0.3796222,-0.13960856923076925
+14,PIT@JAX,42,37.5,-110,0.6203778,0.09656827619047614,37.5,-109,0.3796222,-0.14190890047846882,FanDuel,37.5,-110,0.6203778,0.09656827619047614,BetMGM,37.5,-108,0.3796222,-0.13960856923076925
 15,ATL@WAS,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 15,BAL@PIT,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 15,CHI@BUF,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
