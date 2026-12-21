@@ -1,2 +1,2 @@
 week,game,model_prediction,median_over_line,median_over_price,median_over_cover_probability,median_over_edge,median_under_line,median_under_price,median_under_cover_probability,median_under_edge,best_over_book,best_over_line,best_over_price,best_over_cover_probability,best_over_edge,best_under_book,best_under_line,best_under_price,best_under_cover_probability,best_under_edge
-15,NE@KC,39,37,-105,0.54243178,0.030236658048780507,36.5,-105,0.42598486,-0.0862102619512195,FanDuel,36.5,-115,0.57401514,0.03913141906976747,BetRivers,37.5,-114,0.45756822,-0.0751420603738317
+15,NE@KC,39,36.5,-115,0.57401514,0.03913141906976747,36.5,-105,0.42598486,-0.0862102619512195,BetMGM,36.5,-115,0.57401514,0.03913141906976747,BetRivers,37.5,-114,0.45756822,-0.0751420603738317
