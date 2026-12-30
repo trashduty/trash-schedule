@@ -17,6 +17,10 @@ concurrency:
   group: cfb-odds-update
   cancel-in-progress: false
   
+concurrency:
+  group: cfb-odds-update
+  cancel-in-progress: false
+
 jobs:
   update-data:
     runs-on: ubuntu-latest
